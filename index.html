@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swathi Kolli · Senior React Developer</title>
+<meta name="description" content="Swathi Kolli, Senior React Developer and front-end lead in Hyderabad. Leads a team of 6 building enterprise React and TypeScript UIs, micro-frontends and design systems.">
+<meta property="og:title" content="Swathi Kolli · Senior React Developer">
+<meta property="og:description" content="Front-end lead moving enterprise screens to React, one widget at a time, without breaking the apps they live in.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d3cb4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3cb4'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23f4b41a'%3ESK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Hanken+Grotesk:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cobalt:#1d3cb4;
+  --cobalt-deep:#132a85;
+  --cobalt-ink:#0b1a5c;
+  --cobalt-soft:#dfe5fa;
+  --on-cobalt:#ffffff;
+  --on-cobalt-dim:#c9d3f7;
+  --turmeric:#f4b41a;
+  --turmeric-soft:#fdf0cc;
+  --paper:#f5f6fa;
+  --card:#ffffff;
+  --ink:#10152e;
+  --ink-2:#3a4366;
+  --line:#d5daea;
+  --display:"Archivo",system-ui,sans-serif;
+  --body:"Hanken Grotesk",system-ui,sans-serif;
+  --gutter:clamp(16px,4vw,56px);
+  --max:1180px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--cobalt) var(--paper);accent-color:var(--cobalt)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--turmeric);color:var(--cobalt-ink)}
+a{color:inherit;text-decoration-thickness:.08em;text-underline-offset:.22em}
+a:hover{text-decoration-color:var(--turmeric)}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:3px;border-radius:4px}
+img,svg{display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-999px;top:8px;background:var(--turmeric);color:var(--cobalt-ink);padding:8px 14px;border-radius:8px;z-index:10;font-weight:700}
+.skip:focus{left:16px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,4.4vw,3.25rem);font-weight:800;font-stretch:112%;line-height:1.02;letter-spacing:-.025em}
+h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+p{margin:0}
+mark{background:linear-gradient(transparent 58%,var(--turmeric-soft) 58%);color:inherit;padding:0 .1em}
+.icon{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--cobalt);color:var(--on-cobalt);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(180deg,#000 30%,transparent 100%);pointer-events:none}
+.topbar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
+.mark{display:flex;align-items:center;gap:10px;font:800 1rem/1 var(--display);font-stretch:118%;text-decoration:none;letter-spacing:.01em}
+.mark b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--turmeric);color:var(--cobalt-ink);font-size:.85rem}
+.topbar nav{display:flex;gap:clamp(14px,2.4vw,30px);font-weight:600;font-size:.95rem}
+.topbar nav a{text-decoration:none;color:var(--on-cobalt-dim)}
+.topbar nav a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--turmeric)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(28px,6vw,72px);padding-bottom:clamp(56px,8vw,104px)}
+.name{font-size:clamp(3rem,8.4vw,6rem);font-weight:900;font-stretch:120%;line-height:.9;letter-spacing:-.035em}
+.name span{display:block;color:var(--turmeric)}
+.role{margin-top:22px;font:600 clamp(1.05rem,1.6vw,1.25rem)/1.35 var(--display);font-stretch:108%;color:var(--on-cobalt-dim)}
+.thesis{margin-top:22px;font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.45;max-width:30ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:10px;font:700 1rem/1 var(--body);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--turmeric);color:var(--cobalt-ink);box-shadow:0 6px 18px -6px rgba(8,16,60,.55)}
+.btn-primary:hover{box-shadow:0 12px 26px -8px rgba(8,16,60,.6)}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.where{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--on-cobalt-dim);font-size:.95rem}
+.where span{display:inline-flex;align-items:center;gap:8px}
+
+/* ---------- Mount demo ---------- */
+.mount{position:relative}
+.hosts{display:flex;gap:6px;padding:5px;background:var(--cobalt-deep);border-radius:12px;width:max-content;max-width:100%;margin-bottom:14px}
+.hosts button{appearance:none;border:0;background:transparent;color:var(--on-cobalt-dim);font:600 .9rem/1 var(--body);padding:10px 14px;border-radius:8px;cursor:pointer;white-space:nowrap;transition:background-color .25s,color .25s}
+.hosts button:hover{color:#fff}
+.hosts button[aria-selected="true"]{background:#fff;color:var(--cobalt-ink)}
+.stage{height:400px;display:grid;place-items:center}
+.frame{position:relative;width:100%;height:100%;background:#eef1f8;border-radius:12px;overflow:hidden;box-shadow:0 24px 48px -20px rgba(4,10,45,.65),0 2px 6px rgba(4,10,45,.25);transition:width .7s var(--ease),height .7s var(--ease),border-radius .7s var(--ease);display:grid;grid-template-rows:auto 1fr;color:var(--ink)}
+.chrome{display:flex;align-items:center;gap:10px;height:38px;padding:0 12px;font-size:.78rem;font-weight:600;transition:background-color .5s,color .5s}
+.chrome .dots{display:flex;gap:6px}
+.chrome .dots i{width:10px;height:10px;border-radius:50%;background:#c7cde0}
+.body{display:grid;grid-template-columns:var(--side,150px) 1fr;min-height:0;transition:grid-template-columns .7s var(--ease)}
+.side{background:#dde2ef;padding:12px 10px;overflow:hidden;font-size:.76rem;color:#4a5373;display:flex;flex-direction:column;gap:7px;transition:opacity .4s}
+.side div{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.side div::before{content:"";width:9px;height:9px;border:1.5px solid #8590b3;border-radius:2px;flex:none}
+.side .on{color:var(--cobalt-ink);font-weight:700}
+.side .on::before{background:var(--cobalt);border-color:var(--cobalt)}
+.canvas{padding:16px;display:grid;place-items:center;min-width:0;overflow:hidden}
+/* host variants */
+.frame[data-host="desktop"] .chrome{background:#cfd5e6;color:#38406a}
+.frame[data-host="portal"] .chrome{background:var(--cobalt-ink);color:#fff;height:46px}
+.frame[data-host="portal"] .chrome .dots{display:none}
+.frame[data-host="portal"]{--side:0px}
+.frame[data-host="portal"] .side{opacity:0}
+.frame[data-host="mobile"]{width:252px;border-radius:30px;--side:0px;border:8px solid #0b1236}
+.frame[data-host="mobile"] .chrome{background:#fff;color:var(--ink);justify-content:center}
+.frame[data-host="mobile"] .chrome .dots{display:none}
+.frame[data-host="mobile"] .side{opacity:0}
+.frame[data-host="mobile"] .canvas{padding:10px}
+.portal-links{display:none;gap:14px;margin-left:auto;font-weight:500;opacity:.8}
+.frame[data-host="portal"] .portal-links{display:flex}
+/* the widget (identical in every host) */
+.widget{width:100%;max-width:330px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:0 8px 20px -14px rgba(10,20,70,.5)}
+.w-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.w-id{font:700 .72rem/1 var(--body);letter-spacing:.04em;color:var(--cobalt)}
+.w-title{font:700 1rem/1.25 var(--display);margin-top:5px}
+.w-status{font-size:.7rem;font-weight:700;background:var(--turmeric-soft);color:#6b4b00;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.w-rows{margin:14px 0 0;display:grid;gap:8px;font-size:.84rem}
+.w-rows div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:7px}
+.w-rows dt{color:var(--ink-2)}
+.w-rows dd{margin:0;font-weight:700}
+.w-delta{color:#a1261b}
+.w-foot{display:flex;gap:8px;margin-top:14px}
+.w-foot span{flex:1;text-align:center;font-size:.78rem;font-weight:700;padding:8px;border-radius:8px;border:1px solid var(--line)}
+.w-foot span:first-child{background:var(--cobalt);color:#fff;border-color:var(--cobalt)}
+.caption{margin-top:16px;font-size:.92rem;color:var(--on-cobalt-dim);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.caption strong{color:#fff;font-weight:600}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(72px,10vw,128px) 0}
+.intro p{font:500 clamp(1.35rem,2.6vw,2rem)/1.35 var(--display);letter-spacing:-.01em;max-width:34ch}
+.intro p + p{margin-top:24px;font:400 1.125rem/1.65 var(--body);color:var(--ink-2);max-width:62ch;letter-spacing:0}
+
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
+.work-head p{color:var(--ink-2);max-width:42ch}
+.role-block{display:grid;grid-template-columns:minmax(180px,250px) 1fr;gap:clamp(24px,4vw,64px);padding:clamp(36px,5vw,56px) 0;border-top:2px solid var(--ink)}
+.role-meta .years{font:800 1.6rem/1 var(--display);font-stretch:115%;color:var(--cobalt)}
+.role-meta .org{margin-top:12px;font-weight:700}
+.role-meta .loc{color:var(--ink-2);font-size:.95rem}
+.role-title{font-size:clamp(1.4rem,2.4vw,1.85rem);font-weight:800;font-stretch:108%;letter-spacing:-.015em}
+.role-lede{margin-top:12px;color:var(--ink-2);max-width:62ch}
+.projects{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 44px}
+.project h3{display:flex;align-items:center;gap:10px}
+.project h3 .icon{color:var(--cobalt);width:1.3rem;height:1.3rem}
+.project p{margin-top:8px;color:var(--ink-2);max-width:52ch}
+.project.wide{grid-column:1/-1;background:var(--cobalt-soft);border-radius:14px;padding:clamp(20px,3vw,30px)}
+.project.wide p{color:#2b3561}
+.stack{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.stack li{list-style:none;font-size:.8rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink-2)}
+.stack{padding:0}
+
+/* ---------- Lead band ---------- */
+.lead{background:var(--cobalt);color:#fff}
+.lead-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.lead h2{color:#fff}
+.lead-intro{margin-top:20px;color:var(--on-cobalt-dim);max-width:40ch;font-size:1.1rem}
+.lead ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.lead li{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.lead li:first-child{padding-top:0}
+.lead li .big{font:900 clamp(2rem,3.6vw,2.75rem)/1 var(--display);font-stretch:118%;color:var(--turmeric);min-width:3.2ch}
+.lead li strong{display:block;font:700 1.1rem/1.3 var(--display);color:#fff}
+.lead li span{color:var(--on-cobalt-dim);font-size:.98rem}
+
+/* ---------- Toolkit ---------- */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:clamp(36px,5vw,56px)}
+.kit dt{font:800 .95rem/1.2 var(--display);font-stretch:110%;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.kit dd{margin:0;color:var(--ink-2);font-size:.98rem;line-height:1.7}
+.kit .core dd{color:var(--ink);font-weight:600}
+
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(56px,7vw,88px)}
+.cred{border:1.5px solid var(--line);border-radius:14px;padding:24px;background:var(--card);display:flex;gap:16px;align-items:flex-start}
+.cred .icon{width:28px;height:28px;color:var(--cobalt)}
+.cred p{color:var(--ink-2);margin-top:4px}
+
+/* ---------- Close ---------- */
+.close{background:var(--cobalt-ink);color:#fff;padding:clamp(80px,11vw,140px) 0 40px}
+.close h2{font-size:clamp(2.6rem,7vw,5.5rem);font-stretch:118%;font-weight:900;letter-spacing:-.035em;line-height:.95;max-width:14ch;color:#fff}
+.close h2 span{color:var(--turmeric)}
+.close p{margin-top:24px;color:var(--on-cobalt-dim);max-width:46ch;font-size:1.15rem}
+.close .actions{margin-top:36px}
+.mail{font:700 clamp(1.2rem,2.6vw,1.8rem)/1.2 var(--display);margin-top:40px;display:inline-block;word-break:break-all}
+.foot{margin-top:clamp(64px,8vw,104px);padding-top:24px;border-top:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--on-cobalt-dim);font-size:.9rem}
+
+/* ---------- Responsive ---------- */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr}
+  .stage{height:360px}
+  .lead-grid{grid-template-columns:1fr}
+  .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:700px){
+  .topbar nav{display:none}
+  .role-block{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
+  .kit{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
+  .stage{height:340px}
+  .body{--side:0px}
+  .side{opacity:0}
+  .frame[data-host="mobile"]{width:230px}
+  .hosts button{padding:9px 10px;font-size:.84rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17"/><path d="M8 7.2v.1"/><path d="M12 17v-6.5"/><path d="M12 13.2c0-1.6 1.1-2.7 2.5-2.7s2.5 1 2.5 2.7V17"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0V8z"/><path d="M12 17v4"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 5 12 2.5-6H21"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap topbar">
+    <a class="mark" href="#top" id="top"><b>SK</b>Swathi Kolli</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#lead">Leadership</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="name">Swathi <span>Kolli</span></h1>
+      <p class="role">Senior React Developer · Front-end Lead (React, TypeScript)</p>
+      <p class="thesis">I move enterprise screens to React one widget at a time, without breaking the apps they live in.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:kolliswathi502@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
+        <a class="btn btn-ghost" href="Swathi_Kolli_Resume.pdf" download><svg class="icon"><use href="#i-download"/></svg>Download resume</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/swathi-kolli-98b463139" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a>
+      </div>
+      <div class="where">
+        <span><svg class="icon"><use href="#i-pin"/></svg>Hyderabad, Telangana</span>
+        <span><svg class="icon"><use href="#i-layers"/></svg>7+ years · leading a team of 6</span>
+      </div>
+    </div>
+
+    <div class="mount" aria-label="Demo: one React widget mounted in three host applications">
+      <div class="hosts" role="tablist" aria-label="Host application">
+        <button role="tab" aria-selected="true" aria-controls="frame" data-host="desktop">Desktop (Ext JS)</button>
+        <button role="tab" aria-selected="false" aria-controls="frame" data-host="portal" tabindex="-1">Org portal</button>
+        <button role="tab" aria-selected="false" aria-controls="frame" data-host="mobile" tabindex="-1">Mobile app</button>
+      </div>
+      <div class="stage">
+        <div class="frame" id="frame" role="tabpanel" data-host="desktop">
+          <div class="chrome">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="host-name">Project desktop · Finance</span>
+            <span class="portal-links" aria-hidden="true"><span>Projects</span><span>Finance</span><span>Reports</span></span>
+          </div>
+          <div class="body">
+            <div class="side" aria-hidden="true">
+              <div>Budget</div><div>Estimates</div><div>Bids</div><div>Contracts</div><div class="on">Change Events</div>
+            </div>
+            <div class="canvas">
+              <article class="widget" aria-label="Sample change event widget">
+                <div class="w-head">
+                  <div><div class="w-id num">CE-0142</div><div class="w-title">Level 3 slab redesign</div></div>
+                  <span class="w-status">Pending approval</span>
+                </div>
+                <dl class="w-rows num">
+                  <div><dt>Original budget</dt><dd>₹ 48,20,000</dd></div>
+                  <div><dt>Revised budget</dt><dd>₹ 51,05,500</dd></div>
+                  <div><dt>Change</dt><dd class="w-delta">+ ₹ 2,85,500</dd></div>
+                </dl>
+                <div class="w-foot" aria-hidden="true"><span>Approve</span><span>Comment</span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="caption"><span><strong>Same React widget, three hosts,</strong> one bridge contract.</span><span>Sample data</span></p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="intro">
+    <div class="wrap">
+      <p>I lead front-end work on an enterprise construction and project-management platform, where <mark>80+ finance screens</mark> have to stay fast, consistent and correct.</p>
+      <p>My days split between architecture and hands-on code: setting component and state-management standards, building the micro-frontend bridge that lets legacy Ext JS, portal and mobile hosts load React screens, and reviewing the code six engineers ship. I care about the parts users never notice until they break: performance on large datasets, accessibility, cross-browser behaviour and secure token handling.</p>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="work-head">
+        <h2>Work</h2>
+        <p>Three roles, one thread: React interfaces for data-heavy enterprise products.</p>
+      </div>
+
+      <article class="role-block">
+        <div class="role-meta">
+          <div class="years num">2022 – now</div>
+          <div class="org">Smartapp (Inquest Technologies)</div>
+          <div class="loc">Hyderabad</div>
+        </div>
+        <div>
+          <h3 class="role-title">Lead Frontend Developer, team of 6</h3>
+          <p class="role-lede">I own front-end architecture standards, coding conventions and design reviews, and take part in sprint planning, estimation and architecture discussions with architects, UX, product and backend teams.</p>
+          <div class="projects">
+            <div class="project wide">
+              <h3><svg class="icon"><use href="#i-plug"/></svg>Micro-frontends into legacy hosts</h3>
+              <p>Built React widgets that lazy-load into an Ext JS desktop app, an organization portal and a mobile app through a shared bridge contract, so legacy screens move to React one at a time without breaking any host.</p>
+              <ul class="stack"><li>React</li><li>TypeScript</li><li>Lazy loading</li><li>Bridge contract</li></ul>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-layers"/></svg>Finance modules at scale</h3>
+              <p>Architected a component-based React and TypeScript UI for 80+ screens across Budget, Estimates, Bids, Contracts and Change Events, cutting UI inconsistencies by <strong class="num">40%</strong>.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-grid"/></svg>Grids that stay fast</h3>
+              <p>AG Grid with the server-side row model, virtualization, code splitting and lazy loading keeps large financial datasets responsive.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-bolt"/></svg>Real-time AI agent UI</h3>
+              <p>WebSocket-driven React modules powering conversational interfaces for automated financial reporting and task management.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-check"/></svg>Type safety where money moves</h3>
+              <p>Strict TypeScript and design patterns across financial calculation modules cut production runtime errors by <strong class="num">35%</strong>.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-layers"/></svg>Component library &amp; design system</h3>
+              <p>A reusable Material-UI and SCSS/LESS library with design-system standards, raising velocity and visual consistency across teams.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-flask"/></svg>Quality as a gate</h3>
+              <p>Playwright UI automation alongside Jest and React Testing Library, GitHub Actions checks that block broken builds, and PR reviews that cut merge conflicts by <strong class="num">50%</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="role-block">
+        <div class="role-meta">
+          <div class="years num">2020 – 2022</div>
+          <div class="org">Tecnics Integration Technologies</div>
+          <div class="loc">Hyderabad</div>
+        </div>
+        <div>
+          <h3 class="role-title">Full Stack Developer, React and Django</h3>
+          <div class="projects">
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-pulse"/></svg>OneUpstream</h3>
+              <p>Rebuilt SAP's PRA module as a React and Django application, improving page load by <strong class="num">30%</strong> over the legacy SAP UI.</p>
+              <ul class="stack"><li>React</li><li>Django REST</li><li>PostgreSQL</li></ul>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-key"/></svg>Enterprise sign-in</h3>
+              <p>Okta SDK with SSO/SAML through Express.js and Passport.js, securing access for <strong class="num">500+</strong> enterprise users.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-flask"/></svg>Test-driven by default</h3>
+              <p>TDD with Jest and React Testing Library on every component, reaching <strong class="num">85%+</strong> unit coverage and shorter QA regression cycles.</p>
+            </div>
+            <div class="project">
+              <h3><svg class="icon"><use href="#i-grid"/></svg>APIs and data</h3>
+              <p>RESTful APIs with Django REST Framework over PostgreSQL and MySQL, keeping data consistent across complex relational schemas.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="role-block">
+        <div class="role-meta">
+          <div class="years num">2019 – 2020</div>
+          <div class="org">Tecnics Integration Technologies</div>
+          <div class="loc">Hyderabad</div>
+        </div>
+        <div>
+          <h3 class="role-title">Software Engineer, React and Django</h3>
+          <div class="projects">
+            <div class="project wide">
+              <h3><svg class="icon"><use href="#i-bolt"/></svg>TSports, an IPL fantasy sports MVP</h3>
+              <p>Built the React front end with live scores over WebSockets (Django Channels) for <strong class="num">250+</strong> concurrent users. Parallel processing with Django-Q recalculated scores on every ball, cutting computation latency by <strong class="num">60%</strong>. Google OAuth sign-in and cricket API webhooks kept data flowing in real time.</p>
+              <ul class="stack"><li>React</li><li>WebSockets</li><li>Django Channels</li><li>Django-Q</li><li>OAuth</li></ul>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="lead" class="lead">
+    <div class="wrap lead-grid">
+      <div>
+        <h2>How I lead</h2>
+        <p class="lead-intro">A front-end team moves as fast as its standards let it. I set them, explain them, and hold the line in review.</p>
+      </div>
+      <ul>
+        <li><span class="big num">6</span><div><strong>Engineers mentored</strong><span>Structured code reviews, pair programming and Agile/Scrum ceremonies.</span></div></li>
+        <li><span class="big num">25%</span><div><strong>Faster sprint velocity</strong><span>From clearer conventions, reviews and shared components.</span></div></li>
+        <li><span class="big num">50%</span><div><strong>Fewer merge conflicts</strong><span>Git branching rules, PR reviews and CI checks that block broken builds.</span></div></li>
+        <li><span class="big num">80+</span><div><strong>Screens under one standard</strong><span>Shared architecture across every finance module.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="toolkit">
+    <div class="wrap">
+      <h2>Toolkit</h2>
+      <dl class="kit">
+        <div class="core"><dt>React &amp; architecture</dt><dd>React, Hooks, Context API, design patterns, component libraries and design systems, micro-frontends, React Router, Material-UI</dd></div>
+        <div class="core"><dt>State management</dt><dd>Redux, Redux Toolkit, Redux Thunk and Saga, React Query, Context API</dd></div>
+        <div class="core"><dt>Languages</dt><dd>TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS/LESS</dd></div>
+        <div><dt>Performance &amp; UX</dt><dd>Rendering and page-load optimization, code splitting, lazy loading, virtualization, WCAG/ARIA accessibility, cross-browser support, responsive design, i18n</dd></div>
+        <div><dt>APIs &amp; security</dt><dd>REST, GraphQL, Axios, Fetch, WebSockets, auth and token management, XSS/CSRF prevention, Okta OIDC/SAML SSO</dd></div>
+        <div><dt>Testing &amp; quality</dt><dd>Jest, React Testing Library, Playwright, unit, component and integration testing, TDD, CI quality gates</dd></div>
+        <div><dt>Build &amp; DevOps</dt><dd>Git, npm, Yarn, Webpack, Vite, Babel, Docker, Jenkins, GitHub Actions</dd></div>
+        <div><dt>Backend &amp; data</dt><dd>Node.js, Express.js, Django REST Framework, Python, PostgreSQL, MySQL, AG Grid server-side row model</dd></div>
+        <div><dt>Leadership</dt><dd>Team leadership, mentoring, design reviews, estimation, sprint planning, Agile/Scrum, stakeholder communication</dd></div>
+      </dl>
+
+      <div class="creds">
+        <div class="cred"><svg class="icon"><use href="#i-cap"/></svg><div><h3>B.Tech, Computer Science Engineering</h3><p>ASK Engineering College (JNTUK), Visakhapatnam · <span class="num">2019</span></p></div></div>
+        <div class="cred"><svg class="icon"><use href="#i-badge"/></svg><div><h3>Okta Certified Professional</h3><p>Identity, SSO and access management</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="close">
+  <div class="wrap">
+    <h2>Hiring a front-end lead? <span>Let's talk.</span></h2>
+    <p>Open to senior React and front-end lead roles. The quickest way to reach me is email.</p>
+    <a class="mail" href="mailto:kolliswathi502@gmail.com">kolliswathi502@gmail.com</a>
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:kolliswathi502@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
+      <a class="btn btn-ghost" href="Swathi_Kolli_Resume.pdf" download><svg class="icon"><use href="#i-download"/></svg>Download resume</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/swathi-kolli-98b463139" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a>
+    </div>
+    <div class="foot"><span>© <span class="num">2026</span> Swathi Kolli</span><span>Hyderabad, India</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const frame = document.getElementById('frame');
+  const tabs = [...document.querySelectorAll('.hosts [role=tab]')];
+  const hostName = frame.querySelector('.host-name');
+  const names = { desktop: 'Project desktop · Finance', portal: 'Organization portal', mobile: 'Field app' };
+  let userTouched = false;
+
+  function select(tab, focus) {
+    tabs.forEach(t => { const on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; });
+    const host = tab.dataset.host;
+    const apply = () => { frame.dataset.host = host; hostName.textContent = names[host]; };
+    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(apply); else apply();
+    if (focus) tab.focus();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => { userTouched = true; select(t); });
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); userTouched = true; select(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let i = 0;
+    const timer = setInterval(() => {
+      if (userTouched || document.hidden) { if (userTouched) clearInterval(timer); return; }
+      i = (i + 1) % tabs.length; select(tabs[i]);
+    }, 3800);
+  }
+})();
+</script>
+</body>
+</html>
